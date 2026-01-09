@@ -1,0 +1,15 @@
+city,temperature,humidity,wind_speed,description,datetime
+Lagos,30.35,64,4.68,scattered clouds,2026-01-09 17:04:26.360030
+California,11.25,83,4.63,broken clouds,2026-01-09 17:04:51.810870
+Tokyo,5.0,59,3.6,broken clouds,2026-01-09 17:05:05.228018
+New York,8.87,77,7.2,broken clouds,2026-01-09 17:07:26.344404
+Accra,30.23,70,4.63,clear sky,2026-01-09 17:07:42.032917
+Moscow,-7.21,70,6.11,snow,2026-01-09 17:07:53.690975
+Moscow,-7.21,70,6.11,snow,2026-01-09 17:08:15.627570
+Abuja,35.36,8,2.16,few clouds,2026-01-09 17:08:27.737930
+Pretoria,21.06,88,2.57,broken clouds,2026-01-09 17:08:40.106701
+Lagos,29.03,71,3.98,few clouds,2026-01-09 17:46:30.121011
+Lagos,29.03,71,3.98,few clouds,2026-01-09 17:53:06.646088
+Maryland,8.59,86,2.06,overcast clouds,2026-01-09 17:53:33.903042
+Lagos,29.03,71,3.98,few clouds,2026-01-09 17:58:28.486792
+Moscow,-7.03,83,5.45,light snow,2026-01-09 17:58:43.547585
